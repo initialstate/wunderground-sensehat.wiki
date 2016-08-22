@@ -8,13 +8,13 @@ temp_calibrated = temp - ((cpu_temp - temp)/FACTOR)
 
 We can find the factor by recording the actual temperature and solving for it.
 
-In order to find the actual temperature in the room, we need a different temperature sensor setup. Using a DHT22 sensor ([setup instructions here](https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging/software-install-updated) and script [here]()), we can record and visualize both temperatures simultaneously:
+In order to find the actual temperature in the room, we need a different temperature sensor setup. Using a DHT22 sensor ([setup instructions here](https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging/software-install-updated) and script [here](https://github.com/initialstate/wunderground-sensehat/blob/master/ActualTemp.py)), we can record and visualize both temperatures simultaneously:
 
 <img width="100%" src="https://cloud.githubusercontent.com/assets/10930201/17868117/0e0b6338-6873-11e6-99a6-bfa2987aa723.png">
 
 The result reveals that the Sense HAT's reading is off by 5-6 degrees Fahrenheit pretty consistently.
 
-Adding the CPU temperature into the mix ([with this script]()), first off shows that it is extremely hot, and second off reveals a sort of wave that the Sense HAT measurement mimics.
+Adding the CPU temperature into the mix ([with this script](https://github.com/initialstate/wunderground-sensehat/blob/master/CPUTemp.py)), first off shows that it is extremely hot, and second off reveals a sort of wave that the Sense HAT measurement mimics.
 
 <img width="100%" src="https://cloud.githubusercontent.com/assets/10930201/17869590/9994e856-6879-11e6-9d9e-720133b99db6.png">
 
