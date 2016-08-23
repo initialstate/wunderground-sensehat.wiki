@@ -20,7 +20,7 @@ Adding the CPU temperature into the mix ([with this script](https://github.com/i
 
 After recording for about 24 hours, I solved for the factor using six different readings at six different points in time. Averaging the factor values gave a final factor value of 5.466.
 
-Applying the equation ```temp_calibrated = temp - ((cpu_temp - temp)/5.466), the calibrated temperature came to within one degree of the actual temperature reading:
+Applying the equation ```temp_calibrated = temp - ((cpu_temp - temp)/5.466)```, the calibrated temperature came to within one degree of the actual temperature reading:
 
 <img width="100%" src="https://cloud.githubusercontent.com/assets/10930201/17869811/8b2a5296-687a-11e6-965e-60d849421ae9.png">
 
