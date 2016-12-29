@@ -5,9 +5,9 @@
 
 [![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ)
 
-_**Updated 03/21/2016: added METRIC_UNITS option to select between metric and US units; updated scripts to have better error handling to reduce unwanted script exits**_
+_**Update: added METRIC_UNITS option to select between metric and US units; updated scripts to have better error handling to reduce unwanted script exits**_
 
-_**Updated 03/05/2016: two new bonus sections - adding a map to your dashboard and adding weather alerts**_
+_**Updated: two new bonus sections - adding a map to your dashboard and adding weather alerts**_
 
 Let's face it, we humans talk about the weather a lot ⛅️. The average person talks about the weather four times a day, for an average of 8 minutes and 21 seconds. Do the math and that totals 10 months of your life that you will spend yapping about the weather. The weather ranks as the #1 go-to topic for conversation starters and uncomfortable silence breakers. If we are going to talk about it that much, we might as well take our weather street cred to a whole new level. This super-fun and easy project will leverage the Internet of Things (IoT) and a Raspberry Pi to do just that. 
 
