@@ -1,6 +1,6 @@
 # GitHub and Command Line Basics
 
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/github commandline python basics.png)](https://youtu.be/w3muztSAJLU)
+[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/github%20commandline%20python basics.png)](https://youtu.be/w3muztSAJLU)
 
 We’ve already put in a lot of the leg work for you putting the code together, and organizing the information. We’ll just need you to make a few adjustments along the way. 
 
