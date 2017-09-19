@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Using the wunderground api.png)](https://youtu.be/a9OLcLu_uW8)
+[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Using%20the%20wunderground%20api.png)](https://youtu.be/a9OLcLu_uW8)
 
 In order to use the Wunderground API, you first need your own API key. Getting an API key is quick and free. 
 
