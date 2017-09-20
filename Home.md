@@ -1,7 +1,7 @@
-#Hyper-local Weather Dashboard: Wunderground + Pi Sense HAT
+# Hyper-local Weather Dashboard: Wunderground + Pi Sense HAT
 ---
 
-#Introduction
+# Introduction
 
 [![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ)
 
