@@ -39,4 +39,18 @@ Basically, you give Wunderground the date you want to look at, and Wunderground 
 
 There will be data for each hour of the day approximately.
 
+So all you need to do is:
+1. Copy the script [wunderground_historical.py](https://github.com/initialstate/wunderground-sensehat/blob/master/wunderground_historical.py) (already on your system if you cloned the repo)
+2. Edit it like before - ```$ nano wunderground_historical.py```
+3. Set the desired state and city on lines 10 and 11
+4. Set your Wunderground API key on line 12 and your Initial State access key on line 15
+5. Change your bucket key on line 14 to reflect the key of the dashboard you want to send to
+6. Set the Start and End dates on lines 16 and 17. They should look like ```date(2017,11,16)```
+
+And that's it! You can run the script with ```$ python wunderground_historical.py```.
+
+A couple important things to note:
+* Because this is historical data, it has all already been collected. Meaning that we are streaming a batch of data points every 5 seconds for however as long as our specified time span. You will want to run this on a device that won't be interrupted, like a Pi! If your stream is interrupted, just look for the last date streamed and make that your new start date.
+* In this script, we are only collecting values for temperature, humidity, pressure, precipitation, and wind speed. If you'd like to collect more, just copy the format on lines 60-64 and lines 66-75. You can figure out the 
+
 [<< Part 5: (Bonus) Configure Your Own Weather Alerts](Part-5.-Configure-Your-Own-Weather-Alerts)
