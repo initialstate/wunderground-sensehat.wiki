@@ -51,6 +51,6 @@ And that's it! You can run the script with ```$ python wunderground_historical.p
 
 A couple important things to note:
 * Because this is historical data, it has all already been collected. Meaning that we are streaming a batch of data points every 5 seconds for however as long as our specified time span. You will want to run this on a device that won't be interrupted, like a Pi! If your stream is interrupted, just look for the last date streamed and make that your new start date.
-* In this script, we are only collecting values for temperature, humidity, pressure, precipitation, and wind speed. If you'd like to collect more, just copy the format on lines 60-64 and lines 66-75. You can figure out the 
+* In this script, we are only collecting values for temperature, humidity, pressure, precipitation, and wind speed. If you'd like to collect more, just uncomment the reading you want to add from both lines 65-77 and lines 89-114. 
 
 [<< Part 5: (Bonus) Configure Your Own Weather Alerts](Part-5.-Configure-Your-Own-Weather-Alerts)
