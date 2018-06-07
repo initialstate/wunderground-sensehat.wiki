@@ -1,9 +1,11 @@
-# Hyper-local Weather Dashboard: Wunderground + Pi Sense HAT
+# Hyper-local Weather Dashboard: Weather API (Dark Sky) + Pi Sense HAT
 ---
 
 # Introduction
 
 [![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ)
+
+_**Update: June 7, 2018, Tutorial updated to use Dark Sky API instead of Wunderground :). **_
 
 _**Update: As of May 15, 2018, Wunderground and IBM have stopped providing free API keys. :(**_
 
