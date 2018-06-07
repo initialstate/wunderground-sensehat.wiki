@@ -5,7 +5,7 @@
 
 [![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ)
 
-_**Update: June 7, 2018, Tutorial updated to use Dark Sky API instead of Wunderground :). **_
+_**Update: June 7, 2018, Tutorial updated to use Dark Sky API instead of Wunderground :).**_ 
 
 _**Update: As of May 15, 2018, Wunderground and IBM have stopped providing free API keys. :(**_
 
@@ -17,12 +17,11 @@ Let's face it, we humans talk about the weather a lot ⛅️. The average person
 
 We are going to build our very own hyper-local weather dashboard, capturing the weather inside and outside our house over time. The next time someone asks you "how about the weather lately?", you will be able to whip out your phone and leave them breathless with your mad weather analysis skillz ☀️. 
 
-[![Kit](https://github.com/InitialState/wunderground-sensehat/wiki/img/Kit-Wunderground.jpg)](http://www.mcmelectronics.com/product/83-16564RK)
-
 **What you will need to take the course:**
 
-1. [Raspberry Pi™ 3 Model B Weather Monitor Kit](http://www.mcmelectronics.com/product/83-16564RK)
-2. That's it!
+1. Raspberry Pi w/ internet connectivity
+2. Raspberry Pi SenseHAT
+3. That's it!
 
 ```
 Project level: Beginner
@@ -31,7 +30,7 @@ Approximate fun factor: Off the charts
 ```
 
 **In this step-by-step tutorial, you will:**
-- learn how to use Wunderground's API to get the local outside weather in your area
+- learn how to use a weather API (Dark Sky) to get the local outside weather in your area
 - learn how to use a Raspberry Pi (http://www.raspberrypi.org) with a Sense HAT (https://www.raspberrypi.org/products/sense-hat/) to capture weather data inside your house
 - build your own personal hyper-local weather dashboard that you can access from any web browser on your laptop or mobile device
 - setup your own weather alerts
