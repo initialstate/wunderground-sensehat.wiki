@@ -1,5 +1,3 @@
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/WundergroundDashboard.png)](https://youtu.be/kHzaC1SE7Ro)
-
 Now for the fun part. We are ready to start using the Dark Sky API to create a weather dashboard and capture the weather history for wherever we choose.  To do this, we are going to use the Python script:
 https://github.com/initialstate/wunderground-sensehat/blob/master/darksky.py. This script simply calls the Dark Sky API using your API key and retrieves the weather information on a specified time interval. It also streams that data to your Initial State account, which will allow you to create a Dark Sky weather dashboard.
 
