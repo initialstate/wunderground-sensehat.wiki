@@ -9,7 +9,7 @@ You can either copy this script to your Pi, or access it through the Github repo
 
 From here, you'll be able to access the python file that we'll run to create our weather dashboard.
 
-Before you run it, you need to set your desired parameters and insert your keys. Nano into the wunderground.py file by typing:
+Before you run it, you need to set your desired parameters and insert your keys. Nano into the darksky.py file by typing:
 
     $ nano darksky.py
 
@@ -29,7 +29,7 @@ METRIC_UNITS = False
 # ---------------------------------
 ```
 
-You need to set the desired GPS coordinates and city name. You also have to insert your Dark Sky API key and your Initial State account access key or your data isn't going to go anywhere. The MINUTES_BETWEEN_READS parameter will set how often your script will poll the Wunderground API for weather information. 15 minutes provides a nice interval long-term. For the sake of short-term testing, you can set this to 0.5 minutes. The METRIC_UNITS option allows you to choose between Fahrenheit/Celsius, MPH/KPH, etc.
+You need to set the desired GPS coordinates and city name. You also have to insert your Dark Sky API key and your Initial State account access key or your data isn't going to go anywhere. The MINUTES_BETWEEN_READS parameter will set how often your script will poll the Dark Sky API for weather information. 15 minutes provides a nice interval long-term. For the sake of short-term testing, you can set this to 0.5 minutes. The METRIC_UNITS option allows you to choose between Fahrenheit/Celsius, MPH/KPH, etc.
 
 Once you have your parameters set, you are ready to run your script:
 
