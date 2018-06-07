@@ -13,4 +13,3 @@
     - [(Bonus) Sense HAT Temperature Correction](Part-3.-Sense-HAT-Temperature-Correction)
 - [**Part 4**: (Bonus) Add a Map to Your Dashboard](Part-4.-Add-a-Map-to-Your-Dashboard)
 - [**Part 5**: (Bonus) Configure Your Own Weather Alerts](Part-5.-Configure-Your-Own-Weather-Alerts)
-- [**Part 6**: (Bonus) Add Historical Weather Data](Part-6.-Add-Historical-Weather-Data)
