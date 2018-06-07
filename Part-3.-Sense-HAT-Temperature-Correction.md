@@ -4,7 +4,7 @@ To make the temperature sensor useful, we need to either get the HAT away from t
 
 The CPU is the primary cause of the parasitic heat affecting our temperature sensor, so we need to figure out the correlation. 
 
-[When reviewing the Enviro pHAT for the Pi Zero](http://blog.initialstate.com/tutorial-review-enviro-phat-for-raspberry-pi/) we came up with an equation to account for the CPU temperature affecting a hat's temperature reading. We just need the CPU temperature and a scaling factor to calculate the calibrated temperature:
+When reviewing the Enviro pHAT for the Pi Zero we came up with an equation to account for the CPU temperature affecting a hat's temperature reading. We just need the CPU temperature and a scaling factor to calculate the calibrated temperature:
 
 ```
 temp_calibrated = temp - ((cpu_temp - temp)/FACTOR)
