@@ -43,9 +43,9 @@ Once we hit enter, you’ll see that we’re now in the wunderground-sensehat di
 
 Let’s type ls again to see what files we’ve installed on our pi.
 
-     README.md  sensehat.py  sensehat_wunderground.py  wunderground.py
+     README.md  sensehat.py  sensehat_wunderground.py  wunderground.py ...
 
-Here we see the we’ve got our readme document, and a couple different python files. Let’s take a look at sensehat.py. Instead of jumping into the file w/ the cd command like we did for directory’s, we’re going to use the nano command. The nano command allows us to open up the nano text editor where we have all of our python code for each segment of this project.
+Here we see the we’ve got our readme document, and several python files. Let’s take a look at sensehat.py. Instead of jumping into the file w/ the cd command like we did for directory’s, we’re going to use the nano command. The nano command allows us to open up the nano text editor where we have all of our python code for each segment of this project.
 
 Go ahead and type
 
