@@ -1,4 +1,4 @@
-![Weather Underground](https://github.com/InitialState/wunderground-sensehat/wiki/img/dark-sky.jpg)
+![Dark Sky](https://github.com/InitialState/wunderground-sensehat/wiki/img/dark-sky.jpg)
 
 Dark Sky (https://darksky.net/) specializes in weather forecasting and visualization. The really cool aspect of Dark Sky is that they have an [API](https://en.wikipedia.org/wiki/Application_programming_interface) that we can use to retrieve the weather data (pretty much) any where in the world.  
 
