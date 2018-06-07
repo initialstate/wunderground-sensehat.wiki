@@ -28,6 +28,6 @@ Applying the equation ```temp_calibrated = temp - ((cpu_temp - temp)/5.466)```, 
 
 <img width="100%" src="https://cloud.githubusercontent.com/assets/10930201/17869811/8b2a5296-687a-11e6-965e-60d849421ae9.png">
 
-You can run this calibration correction on the Pi itself, inside of the wunderground_sensehat.py script. 
+You can run this calibration correction on the Pi itself. See https://github.com/initialstate/wunderground-sensehat/blob/master/sensehat_darksky_calibrated.py script. 
 
 [<< Part 3: Hyper-Local Weather Dashboard](Part-3.-Hyper-Local-Weather-Dashboard) - [Part 4: (Bonus) Add a Map to Your Dashboard >>](Part-4.-Add-a-Map-to-Your-Dashboard)
