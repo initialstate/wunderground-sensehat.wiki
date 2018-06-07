@@ -2,9 +2,7 @@
 
 - [Introduction](Home)
 - [Getting Started](Getting-Started)
-- [**Part 1**: Wunderground](Part-1.-Wunderground)
 - [**Part 1**: Weather API - Dark Sky](Part-1.-Weather-API-Dark-Sky)
-    - [How to Use the Wunderground API](Part-1.-How-to-Use-the-Wunderground-API)
     - [How to Use the Dark Sky API](Part-1.-How-to-Use-the-Dark-Sky-API)
     - [Initial State](Part-1.-Initial-State)
     - [A Wunderground Dashboard](Part-1.-A-Wunderground-Dashboard)
