@@ -1,4 +1,4 @@
-## Wunderground + Pi Sense HAT
+## Weather API (Dark Sky) + Pi Sense HAT
 
 - [Introduction](Home)
 - [Getting Started](Getting-Started)
