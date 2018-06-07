@@ -54,4 +54,4 @@ Go ahead and type
 
 Here you can see all of the code we’ve prepared for you for this project. We’re not going to make any changes to this document just yet, but feel free to scroll around and see what we’re going to be doing later in this tutorial.
 
-[<< Introduction](home) - [Part 1: Weather API - Dark Sky >>](Part-1.-Weather-API-Dark-Sky)
+[<< Introduction](home) - [Part 1: Weather API Dark Sky >>](Part-1.-Weather-API-Dark-Sky)
