@@ -7,7 +7,7 @@
 
 _**Update: June 7, 2018, Tutorial updated to use Dark Sky API instead of Wunderground :).**_ 
 
-_**Update: As of May 15, 2018, Wunderground and IBM have stopped providing free API keys. :(**_
+_**Update: May 15, 2018, Wunderground and IBM have stopped providing free API keys. :(**_
 
 _**Update: added METRIC_UNITS option to select between metric and US units; updated scripts to have better error handling to reduce unwanted script exits**_
 
