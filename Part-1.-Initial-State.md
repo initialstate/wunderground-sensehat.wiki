@@ -83,4 +83,4 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 You are now ready to start streaming real data from Dark Sky and more.
 
-[<< Part 1: How to Use the Dark Sky API](Part-1.-How-to-Use-the-Dark-Sky-API) - [Part 1: A Wunderground Dashboard >>](Part-1.-A-Wunderground-Dashboard)
+[<< Part 1: How to Use the Dark Sky API](Part-1.-How-to-Use-the-Dark-Sky-API) - [Part 1: A Dark Sky Dashboard >>](Part-1.-A-Wunderground-Dashboard)
