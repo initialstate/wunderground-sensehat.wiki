@@ -12,4 +12,4 @@ You need to get the latitude/longitude coordinates of your location. One way to 
 - Paste the map coordinates inside of a real-time expression constant assignment (e.g. ="35.9255857,-86.8687994").
 - The map should zoom into the location specified and show a dot at that exact latitude/longitude coordinate.
 
-[<< Part 3: Hyper-Local Weather Dashboard](Part-3.-Hyper-Local-Weather-Dashboard) - [Part 5: (Bonus) Configure Your Own Weather Alerts >>](Part-5.-Configure-Your-Own-Weather-Alerts)
+[<< Part 3: Sense HAT Temperature Correction](Part-3.-Sense-HAT-Temperature-Correction) - [Part 5: (Bonus) Configure Your Own Weather Alerts >>](Part-5.-Configure-Your-Own-Weather-Alerts)
