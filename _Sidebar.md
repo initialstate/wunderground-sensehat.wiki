@@ -5,7 +5,7 @@
 - [**Part 1**: Weather API - Dark Sky](Part-1.-Weather-API-Dark-Sky)
     - [How to Use the Dark Sky API](Part-1.-How-to-Use-the-Dark-Sky-API)
     - [Initial State](Part-1.-Initial-State)
-    - [A Wunderground Dashboard](Part-1.-A-Wunderground-Dashboard)
+    - [A Dark Sky Dashboard](Part-1.-A-Dark-Sky-Dashboard)
 - [**Part 2**: Sense HAT](Part-2.-Sense-HAT)
     - [How to Use the Sense HAT](Part-2.-How-to-Use-the-Sense-HAT)
     - [A Sense HAT Dashboard](Part-2.-A-Sense-HAT-Dashboard)
