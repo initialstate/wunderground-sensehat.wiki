@@ -3,7 +3,7 @@
 
 # Introduction
 
-[![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ)
+[![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ?utm_source=github&utm_medium=video&utm_campaign=%5BL%5D%20-%20%5BTut%5D%20-%20Wunderground-Sensehat%20-%20%5BSU%5D)
 
 _**Update: June 7, 2018, Tutorial updated to use Dark Sky API instead of Wunderground. :)**_ 
 
