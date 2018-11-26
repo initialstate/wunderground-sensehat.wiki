@@ -2,7 +2,7 @@
 
 Let's create a SMS alert whenever temperature drops below freezing.  
 
-We are going to follow the Trigger notification setup process outlined at https://support.initialstate.com/hc/en-us/articles/360002992031-Adding-a-Trigger.  
+We are going to follow the Trigger notification setup process outlined on [the support page](https://support.initialstate.com/hc/en-us/articles/360002992031-Adding-a-Trigger?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Wunderground%20-%20%5BFUS%5D%20-%20Adding%20a%20Trigger%20Support%20Page).
 
 1. Make sure your weather data bucket is loaded.
 2. Click on the bucket's settings in the data shelf (under its name).
