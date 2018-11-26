@@ -1,5 +1,5 @@
 ![Dashboard with Map](https://github.com/InitialState/wunderground-sensehat/wiki/img/DashboardWithMap.jpg)
-We can easily add a map tile to our dashboard showing the location of our weather stream. You can learn more about the interactive map view in tiles at https://support.initialstate.com/hc/en-us/articles/360002745412-Data-View-Type-Map. 
+We can easily add a map tile to our dashboard showing the location of our weather stream. You can learn more about the interactive map view in tiles at [the support page](https://support.initialstate.com/hc/en-us/articles/360002745412-Data-View-Type-Map?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Wunderground%20-%20%5BFUS%5D%20-%20Map%20Tile%20Support%20Page). 
 
 ### Step 1: Get your Location's Latitude/Longitude Coordinates
 ![Step 1: Get Coordinates](https://github.com/InitialState/wunderground-sensehat/wiki/img/GetCoordinates.jpg)
