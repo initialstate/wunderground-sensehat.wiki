@@ -1,6 +1,8 @@
-_**NOTE: As of May 15, 2018, Wunderground and IBM have stopped providing free API keys. :(**_
+_**NOTE: As of May 15, 2018, Wunderground and IBM have stopped providing free API keys. Check out an even better solution using the [DarkSky API](https://github.com/initialstate/wunderground-sensehat/wiki/Part-1.-How-to-Use-the-Dark-Sky-API).**_
 
 [![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Using%20the%20wunderground%20api.png)](https://youtu.be/a9OLcLu_uW8)
+
+_**NOTE: As of May 15, 2018, Wunderground and IBM have stopped providing free API keys. Check out an even better solution using the [DarkSky API](https://github.com/initialstate/wunderground-sensehat/wiki/Part-1.-How-to-Use-the-Dark-Sky-API).**_
 
 In order to use the Wunderground API, you first need your own API key. Getting an API key is quick and free. 
 
