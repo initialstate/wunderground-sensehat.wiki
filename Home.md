@@ -19,9 +19,12 @@ We are going to build our very own hyper-local weather dashboard, capturing the 
 
 **What you will need to take the course:**
 
+![Complete Setup with Cable](https://github.com/InitialState/wunderground-sensehat/wiki/img/complete_setup_with_cable.jpg)
+
 1. Raspberry Pi w/ internet connectivity
 2. Raspberry Pi SenseHAT
-3. That's it!
+3. 6" 40-Pin IDE Male to Female Extension Cable (optional for temperature accuracy)
+4. That's it!
 
 ```
 Project level: Beginner
