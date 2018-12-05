@@ -14,7 +14,7 @@ While not as compact as without the cable, this solution provides temperature re
 
 ## A Much Less Accurate but Compact Solution
 
-The CPU is the primary cause of the parasitic heat affecting our temperature sensor, so we need to figure out the correlation. 
+If you do not want to use an extension cable, a calibration equation can get our local temperature readings in the general ballpark. This is not a super accurate solution but definitely helps. The CPU is the primary cause of the parasitic heat affecting our temperature sensor, so we need to figure out the correlation. 
 
 When reviewing the Enviro pHAT for the Pi Zero we came up with an equation to account for the CPU temperature affecting a hat's temperature reading. We just need the CPU temperature and a scaling factor to calculate the calibrated temperature:
 
