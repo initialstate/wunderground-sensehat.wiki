@@ -12,7 +12,7 @@ While not as compact as without the cable, this solution provides temperature re
 
 ![Complete Setup with Cable](https://github.com/InitialState/wunderground-sensehat/wiki/img/complete_setup_with_cable.jpg)
 
-## A Much Less Accurate but More Compact Solution
+## A Much Less Accurate but Compact Solution
 
 The CPU is the primary cause of the parasitic heat affecting our temperature sensor, so we need to figure out the correlation. 
 
