@@ -1,6 +1,18 @@
 You may notice that your Sense HAT's temperature readings seem a bit high - that's because they are. The culprit is the heat generated from the Pi’s CPU heating up the air around the Sense HAT when it is sitting on top of the Pi.
 
-To make the temperature sensor useful, we need to either get the HAT away from the Pi (which would eliminate the important benefit of being a compact solution) or try to calibrate the temperature sensor reading. A good solution for getting the sensor away from the Pi is either a cable that lets the Sense HAT dangle away from the Pi (like this cable https://www.amazon.com/gp/product/B00FZ41S84/). 
+To make the temperature sensor useful, we need to either get the HAT away from the Pi or try to calibrate the temperature sensor reading.
+
+## A Much Less Compact but Accurate Solution
+
+A good solution for getting the sensor away from the Pi is either a cable that lets the Sense HAT dangle away from the Pi. A 6", 40-pin IDE male to female extension cable cable will do the trick https://www.amazon.com/gp/product/B00FZ41S84/). 
+
+![Complete Setup with Cable](https://github.com/InitialState/wunderground-sensehat/wiki/img/cable.jpg)
+
+While not as compact as without the cable, this solution provides temperature reading accuracy.
+
+![Complete Setup with Cable](https://github.com/InitialState/wunderground-sensehat/wiki/img/complete_setup_with_cable.jpg)
+
+## A Much Less Accurate but More Compact Solution
 
 The CPU is the primary cause of the parasitic heat affecting our temperature sensor, so we need to figure out the correlation. 
 
