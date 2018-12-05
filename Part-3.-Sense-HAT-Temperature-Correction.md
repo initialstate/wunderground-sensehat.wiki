@@ -42,4 +42,6 @@ Applying the equation ```temp_calibrated = temp - ((cpu_temp - temp)/5.466)```, 
 
 You can run this calibration correction on the Pi itself. See https://github.com/initialstate/wunderground-sensehat/blob/master/sensehat_darksky_calibrated.py script. 
 
+Alternatively, you can send the raw temperature into your Initial State account and use a Real-Time Expression to do the correction on your dashboard. See https://support.initialstate.com/hc/en-us/articles/360002999932-Introduction-to-Real-Time-Expressions for more information on Real-Time Expressions. 
+
 [<< Part 3: Hyper-Local Weather Dashboard](Part-3.-Hyper-Local-Weather-Dashboard) - [Part 4: (Bonus) Add a Map to Your Dashboard >>](Part-4.-Add-a-Map-to-Your-Dashboard)
