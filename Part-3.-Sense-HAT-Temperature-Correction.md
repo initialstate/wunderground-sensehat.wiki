@@ -4,7 +4,7 @@ To make the temperature sensor useful, we need to either get the HAT away from t
 
 ## A Much Less Compact but Accurate Solution
 
-A good solution for getting the sensor away from the Pi is either a cable that lets the Sense HAT dangle away from the Pi. A 6", 40-pin IDE male to female extension cable cable will do the trick https://www.amazon.com/gp/product/B00FZ41S84/). 
+A good solution for getting the sensor away from the Pi is a cable that lets the Sense HAT dangle away from the Pi. A 6", 40-pin IDE male to female extension cable cable will do the trick https://www.amazon.com/gp/product/B00FZ41S84/). 
 
 ![Complete Setup with Cable](https://github.com/InitialState/wunderground-sensehat/wiki/img/cable.jpg)
 
