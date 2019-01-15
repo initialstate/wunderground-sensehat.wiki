@@ -35,8 +35,10 @@ $ nohup sudo python sensehat_darksky.py &
 
 After a couple of days, it is interesting to compare the temperature changes in your room versus the temperature changes outside. Same with humidity. If you want to add more sensors to the same dashboard, simply send the data to the same BUCKET_KEY specified in the User Settings (along with the same ACCESS_KEY). These additional sensors can be on any device and located anywhere and still send data to the same bucket. For example, you could have 10 different temperature sensors connected to 10 different types of single-board computers (Pi, Arduino, BeagleBone, Edison) and have them all streaming data into your one hyper-local weather dashboard.  
 
-Check out a live hyper local weather dashboard at https://go.init.st/0hw08py . 
+![Dark Sky Dashboard](https://github.com/InitialState/darksky/wiki/img/darksky_dashboard.jpg)
 
-![Sense HAT + Dashboard](https://github.com/InitialState/wunderground-sensehat/wiki/img/hyperlocal_dashboard.jpg)
+If you want to use the dashboard layout above as your dashboard, you can import this layout into your data bucket by following the instructions at https://init.st/gp9dt8h .
+
+The public share URL for this dashboard is https://go.init.st/0hw08py .
 
 [<< Part 2: A Sense HAT Dashboard](Part-2.-A-Sense-HAT-Dashboard) - [Part 3: Sense HAT Temperature Correction >>](Part-3.-Sense-HAT-Temperature-Correction)
