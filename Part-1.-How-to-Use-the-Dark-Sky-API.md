@@ -1,3 +1,5 @@
+***Edit:  Dark Sky API is no longer accepting new signups https://darksky.net/dev***
+
 In order to use the Dark Sky API, you first need your own API key. Getting an API key is quick and free. 
 
 * https://darksky.net/dev
