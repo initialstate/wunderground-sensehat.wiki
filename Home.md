@@ -5,6 +5,8 @@
 
 [![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ?utm_source=github&utm_medium=video&utm_campaign=%5BL%5D%20-%20%5BTut%5D%20-%20Wunderground-Sensehat%20-%20%5BSU%5D)
 
+_**Update: June 14, 2022, Wunderground will no longer be available starting March 2023 Considering using Initial State Integration Marketplace for codeless weather data. :)**_ 
+
 _**Update: June 7, 2018, Tutorial updated to use Dark Sky API instead of Wunderground. :)**_ 
 
 _**Update: May 15, 2018, Wunderground and IBM have stopped providing free API keys. :(**_
